@@ -1,47 +1,47 @@
-# Introduction to GitHub
+# Introducción a GitHub
 
-_Get started using GitHub in less than an hour._
+_Empieza a usar GitHub en menos de una hora._
 
-## Welcome
+## ¡Te damos la bienvenida!
 
-People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.
+GitHub es una plataforma para colaborar en proyectos y compartir código. En este ejercicio de GitHub Skills aprenderás los conceptos básicos paso a paso. No necesitas experiencia previa: es un buen lugar para empezar a aprender cómo se trabaja en GitHub.
 
-- **Who is this for**: New developers, new GitHub users, and students.
-- **What you'll learn**: We'll introduce repositories, branches, commits, and pull requests.
-- **What you'll build**: We'll make a short Markdown file you can use as your [profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
-- **Prerequisites**: None. This exercise is a great introduction for your first day on GitHub.
-- **How long**: This exercise takes less than one hour to complete.
+- **¿Para quién es?** Para quienes están empezando a usar GitHub, estudiantes y personas que comienzan a programar.
+- **¿Qué aprenderás?** Qué son los repositorios, las ramas, los commits y las solicitudes de cambios (*pull requests*).
+- **¿Qué crearás?** Un archivo Markdown breve que puedes usar como [README de tu perfil](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+- **Requisitos previos:** Ninguno.
+- **Duración:** Menos de una hora.
 
-In this exercise, you will:
+En este ejercicio vas a:
 
-1. Create a branch
-2. Commit a file
-3. Open a pull request
-4. Merge your pull request
+1. Crear una rama para trabajar sin modificar el proyecto principal.
+2. Guardar un archivo y sus cambios con un commit.
+3. Abrir una solicitud de cambios (*pull request*) para proponer tus cambios.
+4. Integrar tus cambios en el proyecto con una fusión (*merge*).
 
-### How to start this exercise
+### Cómo empezar
 
-Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
+Haz una copia del ejercicio en tu cuenta de GitHub. Después, espera **unos 20 segundos** mientras Mona prepara la primera lección y **actualiza la página**.
 
 [![](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=skills&template_name=introduction-to-github&owner=%40me&name=skills-introduction-to-github&description=Exercise:+Introduction+to+GitHub&visibility=public)
 
 <details>
-<summary>Having trouble? 🤷</summary><br/>
+<summary>¿Tienes algún problema? 🤷</summary><br/>
 
-When copying the exercise, we recommend the following settings:
+Al copiar el ejercicio, te recomendamos esta configuración:
 
-- For owner, choose your personal account or an organization to host the repository.
+- En **Owner (propietario)**, elige tu cuenta personal o una organización donde guardar el repositorio.
 
-- We recommend creating a public repository, since private repositories will use Actions minutes.
+- Te recomendamos crear un repositorio público, ya que los repositorios privados consumen minutos de Actions.
 
-If the exercise isn't ready in 20 seconds, please check the [Actions](../../actions) tab.
+Si el ejercicio no está listo después de 20 segundos, revisa la pestaña [Actions](../../actions).
 
-- Check to see if a job is running. Sometimes it simply takes a bit longer.
+- Comprueba si hay una tarea en ejecución. A veces solo necesita un poco más de tiempo.
 
-- If the page shows a failed job, please submit an issue. Nice, you found a bug! 🐛
+- Si aparece una tarea fallida, informa del problema creando un *issue*. ¡Has encontrado un error! 🐛
 
 </details>
 
 ---
 
-&copy; 2026 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+&copy; 2026 GitHub &bull; [Código de conducta](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [Licencia MIT](https://gh.io/mit)
